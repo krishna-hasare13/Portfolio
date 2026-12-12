@@ -22,7 +22,7 @@ const Education = () => {
             </div>
             <p>
               Currently pursuing Bachelor of Technology in Computer Science and
-              Engineering with a CGPA of 7.76/10.
+              Engineering with a CGPA of 7.8/10 (expected graduation May 2027).
             </p>
           </div>
           <div className="career-info-box">

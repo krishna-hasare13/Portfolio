@@ -20,6 +20,8 @@ const Contact = () => {
                 +91 90227 66725
               </a>
             </p>
+            <h4>Location</h4>
+            <p>Kolhapur, Maharashtra, India</p>
           </div>
           <div className="contact-box">
             <h4>Social</h4>

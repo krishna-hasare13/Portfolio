@@ -6,12 +6,11 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          I don't just write code, I build scalable, lasting solutions. I'm a
-          full stack developer and final-year CSE student focused on AI/ML and
-          backend systems, combining strong DSA fundamentals with a builder
-          mindset, adapting quickly and prioritizing performance and
-          maintainability. I take ownership, ask the right questions early, and
-          aim to contribute meaningfully to ambitious systems.
+          I'm Krishna Hasare, a final-year engineering student and full-stack
+          developer based in Kolhapur, Maharashtra. I build reliable web
+          applications, secure backend architectures, and applied AI solutions
+          across enterprise warehouse management, financial intelligence, and
+          healthcare analytics—turning complex ideas into deployable products.
         </p>
       </div>
     </div>

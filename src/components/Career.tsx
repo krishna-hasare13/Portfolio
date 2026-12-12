@@ -18,7 +18,7 @@ const Career = () => {
                 <h4>Freelance Web Developer</h4>
                 <h5>8Bit Studios (Marketing Agency)</h5>
               </div>
-              <h3>June 2026 - Present</h3>
+              <h3>June 2026 - Nov 2026</h3>
             </div>
             <ul>
               <li>

@@ -90,16 +90,18 @@ const WhatIDo = () => {
               <h3>FRONTEND</h3>
               <h4>Building Interactive UIs</h4>
               <p>
-                I develop responsive, performant web applications using modern
-                frontend technologies with a focus on user experience.
+                I develop responsive, accessible web applications using modern
+                React and TypeScript architectures focused on usability.
               </p>
-              <h5>Skillset & tools</h5>
+              <h5>Skillset &amp; tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">HTML5</div>
-                <div className="what-tags">CSS</div>
-                <div className="what-tags">JavaScript</div>
-                <div className="what-tags">TypeScript</div>
                 <div className="what-tags">React.js</div>
+                <div className="what-tags">Next.js</div>
+                <div className="what-tags">TypeScript</div>
+                <div className="what-tags">JavaScript</div>
+                <div className="what-tags">Tailwind CSS</div>
+                <div className="what-tags">HTML5</div>
+                <div className="what-tags">CSS3</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -123,21 +125,21 @@ const WhatIDo = () => {
             </div>
             <div className="what-corner"></div>
             <div className="what-content-in">
-              <h3>BACKEND</h3>
-              <h4>Building Scalable APIs</h4>
+              <h3>BACKEND &amp; AI</h3>
+              <h4>Scalable APIs &amp; Applied ML</h4>
               <p>
-                I build robust server-side solutions with REST APIs, database
-                management, and real-time communication.
+                I engineer secure REST APIs, relational databases, and applied
+                machine learning workflows for real-world software systems.
               </p>
-              <h5>Skillset & tools</h5>
+              <h5>Skillset &amp; tools</h5>
               <div className="what-content-flex">
+                <div className="what-tags">Python</div>
+                <div className="what-tags">Django</div>
+                <div className="what-tags">DRF</div>
+                <div className="what-tags">PostgreSQL</div>
                 <div className="what-tags">Node.js</div>
                 <div className="what-tags">Express.js</div>
-                <div className="what-tags">MongoDB</div>
-                <div className="what-tags">MySQL</div>
-                <div className="what-tags">Python</div>
-                <div className="what-tags">Java</div>
-                <div className="what-tags">C</div>
+                <div className="what-tags">LightGBM</div>
               </div>
               <div className="what-arrow"></div>
             </div>

@@ -4,29 +4,81 @@ import WorkImage from "./WorkImage";
 import { FaGithub, FaLink } from "react-icons/fa6";
 import { MdKeyboardArrowRight } from "react-icons/md";
 
+interface ProjectLink {
+  label: string;
+  url: string;
+  icon: "github" | "live";
+}
 
+interface Project {
+  name: string;
+  category: string;
+  tools: string;
+  image: string;
+  primaryLink: string;
+  links: ProjectLink[];
+}
 
-const projects = [
+const projects: Project[] = [
   {
-    name: "MentorSpace",
-    category: "Real-Time Mentorship Platform",
-    tools: "React, Node.js, Express, MongoDB, WebRTC, Socket.io",
-    link: "https://github.com/krishna-hasare13/Mentorspace",
-    image: "/images/mentorspace.png",
+    name: "VECTRA",
+    category: "Warehouse Management System",
+    tools:
+      "React, TypeScript, Django REST Framework, PostgreSQL, Simple JWT, TanStack Query, Playwright — 5×5 warehouse grid, RBAC & atomic locking",
+    image: "/images/vectra.webp",
+    primaryLink: "https://vectra-ui-three.vercel.app",
+    links: [
+      {
+        label: "Live App",
+        url: "https://vectra-ui-three.vercel.app",
+        icon: "live",
+      },
+      {
+        label: "Frontend",
+        url: "https://github.com/krishna-hasare13/vectra-ui",
+        icon: "github",
+      },
+      {
+        label: "Backend",
+        url: "https://github.com/krishna-hasare13/vectra-api",
+        icon: "github",
+      },
+    ],
   },
   {
-    name: "Cresem",
-    category: "AI Credit Intelligence & Risk Assessment Engine",
-    tools: "Python, FastAPI, LangChain, LLM APIs",
-    link: "https://cresem.asenra.in",
-    image: "/images/IntelliAssess.png",
+    name: "Cresem AI",
+    category: "AI Credit Intelligence & Risk Assessment",
+    tools:
+      "Agentic AI, Multi-Agent Systems, Financial Analytics, Explainable AI, Credit Risk Assessment — 70% manual review reduction",
+    image: "/images/cresem.webp",
+    primaryLink: "https://cresem.asenra.in",
+    links: [
+      {
+        label: "Live Link",
+        url: "https://cresem.asenra.in",
+        icon: "live",
+      },
+    ],
   },
   {
-    name: "Voice Phishing Detection",
-    category: "AI/ML Security Project",
-    tools: "Python, BERT, NLP, Speech-to-Text, ML Pipeline",
-    link: "https://github.com/krishna-hasare13/voice-phishing-detection",
-    image: "/images/voice phishing.png",
+    name: "AURA-ICU",
+    category: "ICU Mortality Risk Prediction",
+    tools:
+      "Python, LightGBM, Streamlit, scikit-learn, Plotly, MIMIC-IV v3.1 — Targeted Lab Staleness (AUROC 0.8559 vs 0.8527 at 24h)",
+    image: "/images/aura-icu.webp",
+    primaryLink: "https://github.com/krishna-hasare13/ICU_Mortality_Prediction",
+    links: [
+      {
+        label: "GitHub",
+        url: "https://github.com/krishna-hasare13/ICU_Mortality_Prediction",
+        icon: "github",
+      },
+      {
+        label: "Live Demo",
+        url: "https://aura-icu.streamlit.app",
+        icon: "live",
+      },
+    ],
   },
 ];
 
@@ -41,7 +93,7 @@ const Work = () => {
 
     setCanScrollLeft(workFlex.scrollLeft > 1);
     setCanScrollRight(
-      workFlex.scrollLeft + workFlex.clientWidth < workFlex.scrollWidth - 1,
+      workFlex.scrollLeft + workFlex.clientWidth < workFlex.scrollWidth - 1
     );
   };
 
@@ -74,7 +126,7 @@ const Work = () => {
           onScroll={updateScrollButtons}
         >
           {projects.map((project, index) => (
-            <div className="work-box" key={index}>
+            <div className="work-box" key={project.name}>
               <div className="work-info">
                 <div className="work-title">
                   <h3>0{index + 1}</h3>
@@ -87,16 +139,28 @@ const Work = () => {
                 <h4>Tools and features</h4>
                 <p>{project.tools}</p>
               </div>
-              <WorkImage image={project.image} alt={project.name} />
-              <div className="work-links">
-                <a
-                  href={project.link}
-                  target="_blank"
-                  className="work-link-btn"
-                  data-cursor="disable"
-                >
-                  {project.name === "Cresem" ? <FaLink /> : <FaGithub />} {project.name === "Cresem" ? "Live Link" : "GitHub"}
-                </a>
+              <WorkImage
+                image={project.image}
+                alt={`${project.name} — ${project.category}`}
+                link={project.primaryLink}
+              />
+              <div
+                className="work-links"
+                style={{ display: "flex", flexWrap: "wrap", gap: "18px" }}
+              >
+                {project.links.map((item) => (
+                  <a
+                    key={item.label}
+                    href={item.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="work-link-btn"
+                    data-cursor="disable"
+                  >
+                    {item.icon === "live" ? <FaLink /> : <FaGithub />}{" "}
+                    {item.label}
+                  </a>
+                ))}
               </div>
             </div>
           ))}

@@ -74,7 +74,13 @@ const SocialIcons = () => {
           </a>
         </span>
       </div>
-      <a className="resume-button" href="/resume.pdf" target="_blank">
+      <a
+        className="resume-button"
+        href="/Krishna_Hasare_Resume.pdf"
+        target="_blank"
+        rel="noopener noreferrer"
+        download="Krishna_Hasare_Resume.pdf"
+      >
         <HoverLinks text="RESUME" />
         <span>
           <TbNotes />
